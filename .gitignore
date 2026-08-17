@@ -1,0 +1,28 @@
+# Node
+node_modules/
+dist/
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+ENV/
+.env
+
+# Project specific
+backend/data/uploads/
+backend/data/processed/
+backend/models/
+*.csv
+*.xlsx
+*.xls
+backend/reports/
+backend/data/datasets_meta.json
+
+# OS
+.DS_Store
+Thumbs.db

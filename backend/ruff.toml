@@ -1,0 +1,8 @@
+[lint]
+ignore = [
+    "BLE001",  # Do not catch blind exception: `Exception`
+    "S110",    # `try`-`except`-`pass` detected
+    "DTZ005",  # `datetime.datetime.now()` called without a `tz` argument
+    "RUF034",  # Useless if-else condition
+    "B008"     # Do not perform function call `File` in argument defaults (standard in FastAPI)
+]
